@@ -5,7 +5,7 @@ Backend: **dl-be** (FastAPI). This repo is static files only.
 | | |
 |---|---|
 | Dev | `npm install && DRIVELEGAL_API=http://127.0.0.1:8003 npm run dev` |
-| Build (auto-deploy entry) | `./build.sh`  → `dist/` |
+| Build entry | `./build.sh`  → `dist/` |
 
 The browser only ever talks to its own origin (`/api/*`, `/auth/*`); the server forwards those to the backend, so there is no API-URL setting to change per environment.
 

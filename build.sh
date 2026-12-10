@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The build entry point for auto-deploy. Output: dist/  (static files; serve behind nginx, see deploy/nginx.conf.template)
+# Build entry point. Output: dist/  (static files; the server team serves them and forwards /api and /auth to the backend)
 set -e
 cd "$(dirname "$0")"
 npm ci
